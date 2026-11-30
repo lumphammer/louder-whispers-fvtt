@@ -1,6 +1,9 @@
 packages:
   - "packages/*"
 "overrides":
+  # @swc/plugin-emotion is a wasm plugin tied to the swc_core ABI, so @swc/core
+  # (via @vitejs/plugin-react-swc) has to be at least as new as the plugin needs
+  "@swc/core": "^1.16.22"
   "vite": "catalog:"
   "vitest": "catalog:"
   "fvtt-types": "catalog:"
