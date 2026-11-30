@@ -6,10 +6,10 @@ packages:
   "fvtt-types": "catalog:"
   "@types/node": "catalog:"
 catalog:
-  vite: "8.3.8"
-  vitest: "^5.1.1"
+  vite: "8.4.0"
+  vitest: "^5.1.2"
   "fvtt-types": "14.366.0-beta.20261027064042"
-  "@types/node": "26.6.6"
+  "@types/node": "26.6.11"
 allowBuilds:
   "@swc/core": true
   classic-level: true
